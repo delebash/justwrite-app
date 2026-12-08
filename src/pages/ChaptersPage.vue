@@ -1294,8 +1294,8 @@ watch(() => project.allChapters.map((c) => `${c.id}:${(project.scenesFor(c.id) |
                 <span class="ai-strip-section-hint">{{ $t('chapters.ai.lineEditsHint') }}</span>
               </div>
               <UiMenuItem v-for="r in proseRules" :key="r.key" class="ai-strip-item" :disabled="aiRunning" @select="(ev) => callProse(r.key, ev.detail.originalEvent)">
-                <div class="ai-strip-label">{{ r.label }}</div>
-                <div class="ai-strip-desc">{{ r.description }}</div>
+                <div class="ai-strip-label">{{ $t(r.labelKey) }}</div>
+                <div class="ai-strip-desc">{{ $t(r.descriptionKey) }}</div>
               </UiMenuItem>
             </template>
             <UiMenuSeparator class="ai-strip-divider" />

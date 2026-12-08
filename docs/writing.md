@@ -398,7 +398,7 @@ The model returns five cards — one per category — each with a short headline
 
 > *"My critique partner flagged passive voice all through chapter 6. I want to sweep just that one issue without touching anything else."*
 
-A grouped section of more targeted revisions, each focused on one craft problem — what a professional line editor would mark up on a final read. All of them run on the selection, or on the whole scene if nothing is selected.
+Each line edit focuses on one craft problem a professional line editor would flag on a final read. Open the scene's **AI** menu and choose a revision under **Line edits**. The edit runs on your selection or, with no selection, on the whole scene.
 
 - **Show don't tell** — trades told-emotion ("she was nervous") for body language, behaviour, and dialogue the reader can feel firsthand.
 - **Passive voice** — switches to active where the actor matters; leaves passive in place when the doer genuinely doesn't (crime scenes, mysteries, agentless states).
