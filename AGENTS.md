@@ -391,6 +391,7 @@ mechanics). Use judgment.
 
 These aren't enforced — they're the project's working agreements.
 
+- **Do not add regression tests.**
 - **The gates are `npm run test:fast` and `npm run smoke`** (Commands, above) —
   run them before claiming code works.
 - **Biome lints; nothing formats** (Tooling, above). Match the file's existing style; don't
