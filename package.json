@@ -1,6 +1,6 @@
 {
   "name": "justwrite",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "JustWrite — a writing app for novels, with AI assistance from any OpenAI-compatible provider.",
   "homepage": "https://delebash.github.io/justwrite-website/",
   "private": true,

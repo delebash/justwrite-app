@@ -7,6 +7,14 @@ Recent changes worth noticing. Older entries fall off the bottom — see the [Ro
 
 ---
 
+## 2026-12-08
+
+**Get back to your manuscript sooner.** When JustWrite finds a finished model in its own AI cache,
+it can open the workspace without measuring the size of every cached file.
+
+**New installations start with llama.cpp v1.1.1 (build b12977).** If you already use a local model,
+open **AI → AI engine console** to check for an engine update.
+
 ## 2026-11-08
 
 **Cancel on the start screen no longer strands you.** When JustWrite loads your default model as it starts,
